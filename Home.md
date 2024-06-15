@@ -1,0 +1,2 @@
+Welcome to the MAVI_UNIDADII_EjerciciosBox2d wiki!
+Los proyectos de esta Unidad II - MAVII están realizados en Visual Studio 2022 con las siguientes herramientas incorporadas desde NutGet: Box2d y SMFL 2.5.1
